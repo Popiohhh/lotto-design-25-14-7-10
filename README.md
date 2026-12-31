@@ -1,7 +1,6 @@
 # A (25,14,7,10) lotto design with 15 blocks
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25842574.svg)]
-(https://doi.org/10.5281/zenodo.25842574)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25842574.svg)](https://doi.org/10.5281/zenodo.25842574)
 
 *[Version française](README.fr.md)*
 
