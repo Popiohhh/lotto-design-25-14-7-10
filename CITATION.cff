@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this result, please cite it as below."
+title: "A (25,14,7,10) lotto design with 15 blocks"
+type: dataset
+authors:
+  - family-names: Sans
+    given-names: Maxim
+version: 1.0.0
+date-released: "2026-12-31"
