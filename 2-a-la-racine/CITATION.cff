@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this result, please cite it as below."
+title: "Three lotto designs with fewer blocks than the best listed values"
+type: dataset
+authors:
+  - family-names: Sans
+    given-names: Maxim
+version: 1.1.0
+date-released: "2027-01-01"
