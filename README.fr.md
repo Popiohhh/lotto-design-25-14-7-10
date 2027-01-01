@@ -1,12 +1,22 @@
-# Un lotto design (25,14,7,10) en 15 blocs
+# Trois lotto designs plus petits que les meilleurs résultats affichés
 
 *[English version](README.md)*
 
-**Résultat.** 15 grilles de 14 numéros, choisis parmi 25, telles que **n'importe quel** tirage de 10 numéros
-a au moins 7 numéros en commun avec une des grilles. Le [Covering Repository](https://www.coveringrepository.com),
-qui tient la table des records, affichait 16 grilles le 31 décembre 2026.
+Un lotto design (v,k,t,m) est une liste de grilles de k numéros parmi v, telle que **n'importe quel** tirage de
+m numéros en partage au moins t avec une des grilles. Le but est d'avoir le moins de grilles possible.
 
-Le résultat est publié et vérifié par machine sur Cairn Commons : [C-322](https://cairn-commons.com/claims/C-322).
+| Case (v,k,t,m) | Affiché | Relevé le | Ici |
+|---|---|---|---|
+| (25,14,7,10) | 16 | 31 déc. 2026 | **15** |
+| (29,15,8,13) | 13 | 1er janv. 2027 | **11** |
+| (29,15,7,11) | 13 | 1er janv. 2027 | **11** |
+
+« Affiché » est la valeur du [Covering Repository](https://www.coveringrepository.com), qui tient la table des
+records. Chaque design améliore aussi sa case complémentaire, voir le dossier `designs`.
+
+Les résultats sont publiés et vérifiés par machine sur Cairn Commons :
+[C-322](https://cairn-commons.com/claims/C-322), [C-331](https://cairn-commons.com/claims/C-331) et
+[C-332](https://cairn-commons.com/claims/C-332).
 
 ## Vérifier
 
@@ -16,18 +26,19 @@ Python 3.10 ou plus, rien à installer :
 python3 verify.py designs/25.14.7.10.txt
 ```
 
-Le script essaie les 3 268 760 tirages possibles, un par un, en quelques secondes.
+Le script essaie tous les tirages possibles, un par un : quelques secondes pour le premier design, une minute ou
+plus pour ceux à 29 numéros.
 
 ## Méthode
 
-Les 25 numéros sont répartis en 12 groupes de tailles inégales. Une grille contient un groupe en entier
+Les numéros sont répartis en 11 ou 12 groupes de tailles inégales. Une grille contient un groupe en entier
 ou pas du tout. Deux tirages qui prennent autant de numéros dans chaque groupe se comportent alors de la même
 façon, ce qui permet de compter exactement et très vite les tirages non couverts. Un recuit simulé
 (simulated annealing) déplace ensuite les numéros et les groupes jusqu'à ce qu'il n'en reste aucun.
 
 ## Limites
 
-- 15 est le meilleur résultat connu à cette date, pas un minimum prouvé.
+- Ce sont les meilleurs résultats connus à ces dates, pas des minimums prouvés.
 - Aucun avantage au vrai loto : la méthode groupe des grilles, elle ne prédit rien.
 
 ## Rôle de l'IA
